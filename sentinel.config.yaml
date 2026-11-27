@@ -18,3 +18,7 @@ verify_target:
     # Builds the example app for every pull request and uploads the simulator build.
     workflow: build-example-apps.yml
     artifact: react-native-paper-example.app.zip
+
+# Temporary: build wait test (AS-88), revert after.
+verify:
+  max_build_wait_minutes: 1
