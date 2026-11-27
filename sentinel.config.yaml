@@ -21,4 +21,4 @@ verify_target:
 
 # Temporary: build wait test (AS-88), revert after.
 verify:
-  max_build_wait_minutes: 0
+  max_build_wait_minutes: 1
