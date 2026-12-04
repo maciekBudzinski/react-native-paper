@@ -109,7 +109,7 @@ const ButtonExample = () => {
 
   return (
     <ScreenWrapper>
-      <List.Section title="Button playground">
+      <List.Section title="Interactive button playground">
         <View style={styles.preview}>
           <Button
             mode={mode}
