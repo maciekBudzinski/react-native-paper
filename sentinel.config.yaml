@@ -12,9 +12,9 @@ user_settings:
 verify_target:
   app:
     bundle_id: com.callstack.reactnativepaperexample
-    platform: ios
-    device: iPhone 17
+    platform: android
+    device: Pixel 9
   build:
     # Builds the example app for every pull request and uploads the simulator build.
     workflow: build-example-apps.yml
-    artifact: react-native-paper-example.app.zip
+    artifact: react-native-paper-example.apk
