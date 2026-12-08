@@ -91,7 +91,7 @@ const SnackbarExample = () => {
               setOptions({ ...options, showSnackbar: !showSnackbar })
             }
           >
-            {showSnackbar ? 'Hide' : 'Show'}
+            {showSnackbar ? 'Hide snackbar' : 'Show snackbar'}
           </Button>
         </View>
       </ScreenWrapper>
@@ -136,3 +136,4 @@ const styles = StyleSheet.create({
 });
 
 export default SnackbarExample;
+// build-wait test 5
