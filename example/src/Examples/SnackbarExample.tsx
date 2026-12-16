@@ -6,7 +6,7 @@ import { Snackbar, Button, List, Text, Switch } from 'react-native-paper';
 import { PreferencesContext } from '../PreferencesContext';
 import ScreenWrapper from '../ScreenWrapper';
 
-const SHORT_MESSAGE = 'Single-line snackbar';
+const SHORT_MESSAGE = 'Shake to dismiss';
 const LONG_MESSAGE =
   'Snackbar with longer message which does not fit in one line';
 
