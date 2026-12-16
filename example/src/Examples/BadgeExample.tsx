@@ -45,7 +45,7 @@ const BadgeExample = () => {
                 },
               ]}
             >
-              999+
+              99+
             </Badge>
           </View>
         </View>
