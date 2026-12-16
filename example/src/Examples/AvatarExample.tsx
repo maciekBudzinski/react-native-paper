@@ -31,7 +31,7 @@ const AvatarExample = () => {
           <Avatar.Icon style={styles.avatar} icon="folder" size={80} />
         </View>
       </List.Section>
-      <List.Section title="Image">
+      <List.Section title="Image avatars">
         <View style={styles.row}>
           <Avatar.Image
             style={styles.avatar}
