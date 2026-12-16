@@ -87,9 +87,12 @@ const SnackbarExample = () => {
         <View style={styles.wrapper}>
           <Button
             mode="outlined"
-            onPress={() =>
-              setOptions({ ...options, showSnackbar: !showSnackbar })
-            }
+            onPress={() => {
+              if (!showSnackbar) {
+                console.log('[SnackbarExample] snackbar shown');
+              }
+              setOptions({ ...options, showSnackbar: !showSnackbar });
+            }}
           >
             {showSnackbar ? 'Hide' : 'Show'}
           </Button>
