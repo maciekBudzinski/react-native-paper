@@ -123,7 +123,7 @@ const ButtonExample = () => {
             animateShape={animateShape}
             onPress={() => {}}
           >
-            Play me
+            Try me
           </Button>
         </View>
 
