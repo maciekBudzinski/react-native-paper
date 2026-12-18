@@ -8,13 +8,22 @@ user_settings:
   reviewers:
     - maciekBudzinski
 
-# What `/verify` installs and checks. Read from the default branch, never from the pull request.
+# What `/verify` installs and checks, one block per platform. Each platform is its own
+# verification. Read from the default branch, never from the pull request.
 verify_target:
-  app:
-    bundle_id: com.callstack.reactnativepaperexample
-    platform: ios
-    device: iPhone 17
-  build:
-    # Builds the example app for every pull request and uploads the simulator build.
-    workflow: build-example-apps.yml
-    artifact: react-native-paper-example.app.zip
+  ios:
+    app:
+      bundle_id: com.callstack.reactnativepaperexample
+      device: iPhone 17
+    build:
+      # Builds the example app for every pull request and uploads the simulator build.
+      pipeline: build-example-apps.yml
+      artifact: react-native-paper-example.app.zip
+  android:
+    app:
+      bundle_id: com.callstack.reactnativepaperexample
+      device: Pixel 9
+    build:
+      # The same workflow uploads the release APK.
+      pipeline: build-example-apps.yml
+      artifact: react-native-paper-example.apk
