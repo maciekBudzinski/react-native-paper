@@ -3,10 +3,9 @@
 # Only the keys below may be set here; everything else is controlled by the Sentinel operator.
 # Anything left out keeps the operator default.
 
-user_settings:
-  # Who may start a review, besides the account that linked the installation.
-  reviewers:
-    - maciekBudzinski
+# Who may start a review, besides the account that linked the installation.
+reviewers:
+  - maciekBudzinski
 
 # What `/verify` installs and checks, one block per platform. Each platform is its own
 # verification. Read from the default branch, never from the pull request.
